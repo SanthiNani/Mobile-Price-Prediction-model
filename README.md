@@ -60,6 +60,6 @@ price_range	int	Target variable:
 ![Screenshot 2025-06-10 232223](https://github.com/user-attachments/assets/e682b499-caf0-49b9-b8ae-3d17905ef3d5)
 
 # 👨‍💻 Author
-Syam Doppasani
+Santhi Raju Peddapati
 
-For freelance work or collaborations: syamdoppasani@gmail.com
+For freelance work or collaborations: santhinani364@gmail.com
